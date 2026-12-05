@@ -37,5 +37,5 @@ Run all cells in order from the project folder.
 ## Dataset reference
 [AirPassengers — R datasets documentation](https://stat.ethz.ch/R-manual/R-devel/RHOME/library/datasets/html/AirPassengers.html)
 
-## Acknowledgment
-This educational project was prepared with AI assistance.
+
+
